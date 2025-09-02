@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Change Image on Button Click</title>
+<style>
+  #myImage {
+    width: 300px;
+    height: auto;
+  }
+</style>
+</head>
+<body>
+
+<img id="myImage" src="download(2).jpg" alt="Image" />
+<br /><br />
+<button id="changeBtn">Change Image</button>
+
+<script>
+  const image = document.getElementById('myImage');
+  const button = document.getElementById('changeBtn');
+
+  button.addEventListener('click', () => {
+    if (image.src.includes('Image+1')) {
+      image.src = 'download(2).jpg';
+    } else {
+      image.src = 'download(3).jpg';
+    }
+  });
+</script>
+
+</body>
+</html>

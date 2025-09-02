@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play Sound on Button Click</title>
+</head>
+<body>
+
+<button id="playSoundBtn">Play Sound</button>
+
+<audio id="sound" src="On The Flip.mp3"></audio>
+
+<script>
+  const button = document.getElementById('playSoundBtn');
+  const sound = document.getElementById('sound');
+
+  button.addEventListener('click', () => {
+    sound.play();
+  });
+</script>
+
+</body>
+</html>

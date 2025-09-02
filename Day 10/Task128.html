@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Toggle Visibility</title>
+  <style>
+    #toggleContent {
+      display: none; /* hidden initially */
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #eef;
+      border: 1px solid #99c;
+    }
+  </style>
+</head>
+<body>
+
+<button id="toggleBtn">Show/Hide Content</button>
+
+<div id="toggleContent">
+  <p>This content will be toggled on button click.</p>
+</div>
+
+<script>
+  const toggleBtn = document.getElementById('toggleBtn');
+  const toggleContent = document.getElementById('toggleContent');
+
+  toggleBtn.addEventListener('click', () => {
+    // Toggle display between none and block
+    if (toggleContent.style.display === 'none' || toggleContent.style.display === '') {
+      toggleContent.style.display = 'block';
+    } else {
+      toggleContent.style.display = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>

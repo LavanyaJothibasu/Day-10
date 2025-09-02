@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Button Click Counter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+    #count {
+      margin-top: 1rem;
+      font-size: 1.5rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="clickBtn">Click Me</button>
+  <div id="count">Button clicked 0 times</div>
+
+  <script>
+    const button = document.getElementById('clickBtn');
+    const countDisplay = document.getElementById('count');
+    let count = 0;
+
+    button.addEventListener('click', () => {
+      count++;
+      countDisplay.textContent = `Button clicked ${count} times`;
+    });
+  </script>
+
+</body>
+</html>

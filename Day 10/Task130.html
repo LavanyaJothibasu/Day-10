@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Loading Animation Example</title>
+<style>
+  /* Fullscreen loader */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 8px solid #f3f3f3;
+    border-top: 8px solid #6a5acd; /* purple */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+  }
+
+  @keyframes spin {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+  }
+
+  /* Hide content initially */
+  #content {
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div id="loader">
+  <div class="spinner"></div>
+</div>
+
+<div id="content">
+  <h1>Welcome to the page!</h1>
+  <p>This content appears after loading is complete.</p>
+</div>
+
+<script>
+  window.addEventListener('load', () => {
+    // Hide loader and show content
+    document.getElementById('loader').style.display = 'none';
+    document.getElementById('content').style.display = 'block';
+  });
+</script>
+
+</body>
+</html>

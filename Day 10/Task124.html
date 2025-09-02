@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mouse Coordinates</title>
+  <style>
+    body {
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    #coordinates {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Move your mouse anywhere</h2>
+  <div id="coordinates">X: 0, Y: 0</div>
+
+  <script>
+    document.addEventListener("mousemove", function(event) {
+      const x = event.clientX;
+      const y = event.clientY;
+      document.getElementById("coordinates").textContent = `X: x, Y:{y}`;
+    });
+  </script>
+
+</body>
+</html>
